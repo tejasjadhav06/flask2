@@ -7,6 +7,7 @@ def home():
     return """
 	Hello, I am Tejas Jadhav.
 	I am an AI Engineer.
+	I am purshuing PGCP-AI course at CDAC ACTS Pune.
 		"""
 
 if __name__ == "__main__":
